@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ali2827ab-blip.github.io/upcoming-movies-hub/sitemap.xml
