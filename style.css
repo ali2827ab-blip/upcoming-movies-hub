@@ -59,6 +59,12 @@ form.contact button{background:var(--gold);color:#111;border:0;padding:11px 22px
 footer.site{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 34px;color:var(--muted);font-size:.9rem}
 footer.site nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:10px}
 footer.site nav a{color:var(--muted)}
+.movie h1 .year{color:var(--muted);font-weight:600;font-size:1.35rem}
+.head-meta{display:flex;gap:16px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:.95rem;margin:8px 0 12px}
+.head-meta .rating{color:var(--gold2);font-weight:700}
+.head-meta .rating .star{color:var(--gold)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.chip{background:var(--card2);border:1px solid var(--line);color:var(--text);padding:3px 12px;border-radius:20px;font-size:.85rem}
 @media (max-width:700px){
  .movie{grid-template-columns:1fr;gap:16px}
  .poster-box img{max-width:280px;margin:0 auto}
